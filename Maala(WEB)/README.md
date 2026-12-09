@@ -63,20 +63,15 @@ cd client
 npm start
 ```
 
-The application will be available at:
-- Frontend: http://localhost:3000
-- Backend: http://localhost:5000
 
-## API Endpoints
-
-### Authentication
+ Authentication
 - POST /api/auth/register - Register a new user
 - POST /api/auth/login - Login user
 - GET /api/auth/me - Get current user
 - PATCH /api/auth/me - Update user profile
 - DELETE /api/auth/me - Delete user account
-
-### Products
+- 
+ Products
 - GET /api/products - Get all products with filters
 - GET /api/products/:id - Get product by ID
 - POST /api/products/:id/price-alert - Create price alert
